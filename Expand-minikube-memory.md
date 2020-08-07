@@ -2,9 +2,9 @@
 
 To do this:
 
-Stop minikube with "minikube stop"
+Stop minikube with "**minikube stop**"
 
-Delete your existing minikube with "minikube delete"
+Delete your existing minikube with "**minikube delete**"
 
 Remove any config files with "**rm -rf ~/.kube**" and "**rm -rf ~/.minikube**". Or, delete these folders using your file explorer. The folders are stored in your home directory, which under windows will be "c:\Users\<your username>"
 
